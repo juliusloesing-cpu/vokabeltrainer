@@ -1,0 +1,726 @@
+{
+  "rambut": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "suami": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "4": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Bapak": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "keledai": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "hafal→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Maret→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "di situ→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "lari→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "• Apakah kamu lapar?→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "• Terima kasih→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "minggu→DE": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "➡️ buat→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "pada→DE": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "lemari→DE": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "• Bahu kanan (rechte Schulter)→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "akan→DE": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "orang→DE": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "kutu→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "nanti / sebentar→DE": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "Bapak→DE": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "lampu→DE": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "harga": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "➡️ buat": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "naik": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "tiba": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "(t oder s fällt oft weg": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "ember": {
+    "richtig": 1,
+    "falsch": 1
+  },
+  "hangat": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "cinta": {
+    "richtig": 1,
+    "falsch": 2
+  },
+  "• Dahi (Stirn)": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "makan malam": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "lusa": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "murid": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "imut": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "buah bibir": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "di mana?": {
+    "richtig": 1,
+    "falsch": 1
+  },
+  "bahagia": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "uang": {
+    "richtig": 1,
+    "falsch": 2
+  },
+  "perut": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Itu bukan rumah saya.": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "merokok": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "1": {
+    "richtig": 1,
+    "falsch": 1
+  },
+  "panas": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "tuan": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "dibawah": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "punya": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "terima kasih": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "bagus": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "• Bahu kanan (rechte Schulter)": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "➡️ hitung": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "malu-malu kucing": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "sekarang": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "➡️ menonton film": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "➡️ jawab": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "pohon": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "baru": {
+    "richtig": 2,
+    "falsch": 0
+  },
+  "5": {
+    "richtig": 1,
+    "falsch": 1
+  },
+  "➡️ meng-": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "salib": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "hutan": {
+    "richtig": 5,
+    "falsch": 0
+  },
+  "kotak sampah": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "jangan": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kambing": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "pada": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "ayah": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "sehat": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "baju": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "selesai": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "di mana … ?": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "nyonya": {
+    "richtig": 1,
+    "falsch": 1
+  },
+  "minta": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Waikelo": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "lumba-lumba": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "putri": {
+    "richtig": 2,
+    "falsch": 0
+  },
+  "belah": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Jumat": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "di sana": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "pirang": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kenyang": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Adik": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "kemarin": {
+    "richtig": 3,
+    "falsch": 0
+  },
+  "bukit": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "apa kabar?": {
+    "richtig": 1,
+    "falsch": 1
+  },
+  "atas": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "jantan": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kursi": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "tas": {
+    "richtig": 1,
+    "falsch": 1
+  },
+  "sedih / sayang": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "sangat / sekali": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "nakal": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "Dahi": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "janda": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "panjang": {
+    "richtig": 0,
+    "falsch": 3
+  },
+  "sopan": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "belajar": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "sikat": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Rabu": {
+    "richtig": 2,
+    "falsch": 0
+  },
+  "kelapa": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "kembali": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "datang": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Selasa": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "kalah": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "siku": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "halaman": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "meja": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "selamat ulang tahun": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "bayi": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Februari": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "hitam": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "tendang": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "halaman rumah": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "sapu": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "mata": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "terakhir": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "mahal": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "paksa": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "berbahaya / bahaya": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kecil": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "dingin": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "April": {
+    "richtig": 1,
+    "falsch": 1
+  },
+  "beli": {
+    "richtig": 0,
+    "falsch": 3
+  },
+  "jaga": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "9": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "pasar": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "lebih baik": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "dada": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "buah": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "indah": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "bambu": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "guru": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "lambat": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Selamat ulang tahun": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "tanpa": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "cemburu": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "menyanyi": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "2": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "kosong": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "November": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "genteng": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "habis": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "kutu": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "putra": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kering": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Permisi": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "minggu": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "September": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "taman": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "cari": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kasihan": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "mengerti": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "bisakah …?": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Bagus": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Habis": {
+    "richtig": 0,
+    "falsch": 2
+  },
+  "permisi": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kerbau": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Saya sedang belajar": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "hijau": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "lelah": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "Mari kita": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "tutup": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "lari": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kuning": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kucing": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "seram": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "Saudari": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "gantung": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "kamu sudah …?": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "ngantuk": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "hidung": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "hitung": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "antara": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "sesudah / setelah": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "meninggal": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "menulis surat": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "dekat": {
+    "richtig": 0,
+    "falsch": 1
+  },
+  "bagus sekali": {
+    "richtig": 1,
+    "falsch": 0
+  },
+  "nasi": {
+    "richtig": 2,
+    "falsch": 0
+  },
+  "2025-10-16": {
+    "richtig": 20,
+    "falsch": 13
+  },
+  "2025-10-17": {
+    "richtig": 165,
+    "falsch": 273
+  },
+  "2025-10-18": {
+    "richtig": 34,
+    "falsch": 55
+  }
+}
